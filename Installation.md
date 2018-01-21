@@ -16,12 +16,11 @@ Deploy production server on Ubuntu 14.04
 
 ### 1. Setup deploy user
 
-Create (if it doesn’t exist) deploy user, and assign it to the sudo group:
+Create (if it doesn’t exist) deploy user, and assign it to the sudo group and re-login as deploy user:
 
     sudo adduser deploy
     sudo usermod -a -G sudo deploy
-
-Re-login as deploy user
+    su deploy
 
 ### 2. Install Ruby
 
